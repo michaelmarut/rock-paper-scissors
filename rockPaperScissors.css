@@ -1,0 +1,50 @@
+body {
+    background-color: skyblue;
+    text-align: center;
+
+    font-weight: bold;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: blue;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.arena {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    margin-top: 60px;
+}
+
+.player, .enemy {
+    background: #f3f4f6;
+    padding: 20px;
+    border-radius: 10px;
+    width: 280px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+button {
+    width: 150px;
+    height: 40px;
+
+    background: #2563eb; 
+    color: white;
+
+    border: 2px solid #1e40af;
+    border-radius: 7px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    margin: 6px 0;
+    transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
